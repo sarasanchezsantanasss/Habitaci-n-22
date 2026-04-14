@@ -1,0 +1,113 @@
+:: StoryTitle
+Escapar de la habitación 22
+
+
+:: StoryData
+{
+  "ifid": "2B09AAE3-EDE5-4007-82A3-F25FE66DDA80",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "La habitación 22",
+  "zoom": 1
+}
+
+
+:: Distraer {"position":"400,500","size":"100,100"}
+La masa palpita mientras emite un sonido parecido a un siseo. Te llevas la mando al bolsillo en busca de tu arma, pero no la encuentras. Sin embargo, encuentras una bengala de emergencia y un frasco de reactivo químico. Lanzas el frasco hacia el otro extremo del pasillo. El cristal estalla y el líquido explota.
+
+La masa, sensible a las vibraciones, se desliza con rapidez hacia el ruido, dejando libre la puerta blindada. Tienes apenas unos segundos. Consigues abrir la puerta y el profesor sale. Está pálido, pero ileso. Sin embargo, al no haber eliminado a la criatura, esta sigue suelta y acechando en los conductos. El profesor, con cara de terror, te comenta que Krick no es solo un experimento biológico, es una infección consciente y si llega a los conductos de ventilación exteriores, la ciudad será un cementerio en 24 horas. Te pide ir al Laboratorio Central, en el subsuelo, el único lugar en el que puede acabar con la criatura del todo.
+
+Vuelve a sonar el walkie débilmente: "Robert... estoy en la Planta 0... algo me ha mordido... no puedo moverme. Hay huevos por todas partes... se están moviendo, Robert. Ayúdame… ". El silencio que sigue en el pasillo es sepulcral. El Profesor te mira, luego mira el walkie y finalmente niega con la cabeza.
+
+[[Ir al Laboratorio Central->Final Ciudad a Salvo]]
+
+[[Ir a salvar a Cilia->Final fin Humanidad]]
+
+
+:: Final Ciudad a Salvo {"position":"400,625","size":"100,100"}
+Le das la espalda al walkie y sigues al Profesor hacia las profundidades. Mientras bajas por las escaleras, los gritos de Cilia por el walkie se vuelven más débiles… Al llegar al Laboratorio Central ya no se oye nada. Lindley te mira con una mezcla de respeto y horror. 
+
+Has salvado a millones, pero el silencio en tu radio te pesará para siempre. El profesor se pone a realizar operaciones inteligibles en el ordenador y, en el momento que relaja sus músculos y dice “hecho”, se oye un gran estruendo. “No queda ninguno vivo”, afirma. 
+
+Tras esto salís del edificio, solos, sin Cilia ya que ella no lo ha conseguido.
+
+[[Volver al inicio de la historia->La habitación 22]] 
+
+
+:: Final Cobarde {"position":"650,625","size":"100,100"}
+El terror lo puede todo. Ves a las criaturas salir de los huevos; son cientos. Sabes que si intentas ayudarla, ninguno de los dos llegará al panel de cierre.
+
+Miras a Cilia; ella te suplica, pero la ignoras. Usas tus últimas fuerzas para saltar sobre los huevos y meterte en la cápsula rápidamente tras programar el cierre de la cápsula en el panel B, como el profesor te enseñó. Escuchas el grito de Cilia mientras subes en la cápsula lanzadera y después, silencio.
+
+Cuando sales a la superficie, mientras te atienden los sanitarios te das cuenta de lo que ha sucedido. Estas vivo pero no ha servido de nada. El profesor Lindley ha muerto, era quien te habló por el walkie. Cilia también. Y la masa sigue viva, preparada para atacar a toda la ciudad.
+
+[[Volver al inicio de la historia->La habitación 22]]
+
+
+:: Final Sacrificio {"position":"650,500","size":"100,100"}
+Decides salvar a Cilia. Ya has huído antes, no podrías vivir con esto en tu conciencia… además, tienes más probabilidades de sobrevivir tú, ¿no? 
+
+El panel externo pita: "Carga detectada. Cierre manual requerido en el panel B". 
+Corres hacia el panel que está en la pared opuesta. Mientras tus dedos golpean las teclas para sellar la cápsula, sientes cómo las primeras crías de Krick se enganchan a tus piernas. Escuchas el cristal, Cilia está a salvo yendo hacia la libertad, lo que no sabes es que ya no hay vida en su cuerpo. 
+
+Tu último pensamiento es el sonido de la cápsula yendo, después todo se funde a negro.
+
+
+[[Volver al inicio de la historia->La habitación 22]]
+
+
+:: Final fin Humanidad {"position":"525,625","size":"100,100"}
+No puedes dejarla morir sola en la oscuridad. 
+
+Te zafas del agarre del Profesor y corres hacia el ascensor. "¡Eres un idiota!", grita Lindley mientras va hacia el otro lado del pasillo. Llegas a la planta 0 y encuentras a Cilia entre las telarañas. Está viva, pero su herida brilla en un tono que no te de ninguna buena espina. La cargas sobre tus hombros justo cuando escuchas el estruendo de los ventiladores exteriores abriéndose. 
+
+Has salvado a tu amiga, pero el aire que respiras ahora lleva el fin de la humanidad en cada partícula.
+
+[[Volver al inicio de la historia->La habitación 22]]
+
+
+:: La habitación 22 {"position":"400,250","size":"100,100"}
+Despiertas en un habitáculo de paredes oscuras y frías. Miras a tu alrededor y rápidamente identificas dónde estás, la habitación 22. Se trata de una de las salas más peligrosas del edificio junto a la 11, ambas son las habitaciones con mayor grado de radiactividad y nunca habías estado en ellas, pero las habías visto por cámaras. 
+
+No recuerdas cómo llegaste hasta ahí pero en el monitor del ordenador que tienes al lado pone: “Protocolo de evacuación por intrusos”. La puerta de la habitación está abierta. Te dispones a salir pero, en ese momento empieza a sonar un grito de ayuda por el walkie que hay al lado del monitor.
+
+[[Responder al walkie->Profesor Lindley]]
+
+[[Salir por la puerta->Pasillo Izquierdo]]
+
+
+:: Matar {"position":"525,500","size":"100,100"}
+No puedes arriesgarte a que esa cosa te persiga por la espalda. Ves una tubería de nitrógeno líquido justo encima de la puerta 11. Te lanzas a romperla con el bolígrafo que siempre llevas colgado a la bata. El chorro de líquido corrosivo impacta directamente sobre la masa, pulverizándola en segundos. Con un golpe seco, la estructura se quiebra en mil pedazos. 
+
+El camino es seguro, pero el estruendo ha hecho que las luces de emergencia de todo el bloque se tornen rojas. Algo mucho más grande ha escuchado el estallido desde los niveles inferiores. No era el único ser. Y ahora está más enfadado. El profesor Lindley se libera, está pálido, pero ileso. El profesor, con cara de terror, te comenta que Krick no es solo un experimento biológico, es una infección consciente y si llega a los conductos de ventilación exteriores, la ciudad será un cementerio en 24 horas. Te pide ir al Laboratorio Central, en el subsuelo, el único lugar en el que puede acabar con la criatura del todo.
+
+Vuelve a sonar el walkie débilmente: "Robert... estoy en la Planta 0... algo me ha mordido... no puedo moverme. Hay huevos por todas partes... se están moviendo, Robert. Ayúdame.... ". El silencio que sigue en el pasillo es sepulcral. El Profesor te mira, luego mira el walkie y finalmente niega con la cabeza.
+
+[[Ir al Laboratorio Central->Final Ciudad a Salvo]] 
+
+[[Ir a salvar a Cilia->Final fin Humanidad]] 
+
+
+:: Pasillo Izquierdo {"position":"525,375","size":"100,100"}
+Sales por la puerta sin tener muy claro a dónde dirigirte. Enfilas el pasillo de la izquierda y te encuentras un ascensor por el que decides subir ya que crees que estás en el sótano. Pinchas en la “planta 0” y al salir del ascensor encuentras una telaraña gigante con huevos del tamaño de sandías. 
+
+Sigues sin tener claro lo que pasó pero empiezas a sospechar que todo esto es obra de Krick, el experimento biológico del profesor Lindley. Te entra el pánico. Acto seguido oyes un grito de socorro en la habitación de al lado y te acercas a mirar. Descubres a Cilia, tu compañera, tirada en el suelo con un mordisco en el costado, se desangra, el veneno de Krick está haciendo efecto. De repente, un sonido de vidrio rompiéndose resuena en el pasillo: uno de los huevos se ha roto. Una extremidad larga, húmeda y translúcida sale de la cáscara.
+
+El pánico te paraliza. Miras a tu alrededor buscando una salida y ves la Unidad Médica, una cápsula para enviar a heridos a la superficie de forma estanca. Intentas abrir la cápsula para meter a Cilia, pero la pantalla parpadea en rojo: "ERROR: Protocolo de bioseguridad activo, solo se permite un viaje". Los huevos a tu alrededor empiezan a latir al unísono. La Matriz sabe que estás ahí. Tienes segundos antes de que las crías te rodeen, pero solo puedes salvar a uno de los dos.
+
+[[Meter a Cilia en la cápsula->Final Sacrificio]]
+
+[[Huir solo->Final Cobarde]]
+
+
+:: Profesor Lindley {"position":"400,375","size":"100,100"}
+Respondes diciendo “Aquí Robert, ¿qué ha sucedido?”. A lo que obtienes una respuesta: “Soy el profesor Lindley, uno de nuestros experimentos se ha fugado y me ha encerrado en la habitación 11. 
+
+La puerta está atascada por fuera y necesito ayuda para salir y volver a atraparlo, yo te diré como llegar hasta aquí y luego saldremos juntos, ayúdame por favor”. 
+Aceptas y te dispones a seguir las instrucciones del profesor, bajas a la planta baja por las escaleras de incendios y al final del pasillo, cruzas la puerta de la derecha para abrir otra puerta después, en la que te encuentras un pasillo en el que hay carteles de peligro radiación. 
+
+Una vez en el pasillo no te es difícil identificar la puerta 11, es la única blindada… y no solo eso, hay una masa en el suelo delante de ella que ya se ha percatado de tu presencia.
+
+[[Distraer a la masa->Distraer]]
+
+[[Matar a la masa->Matar]]
